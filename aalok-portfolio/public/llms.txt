@@ -1,0 +1,39 @@
+
+# Aalok Parekh
+
+> Personal portfolio of Aalok Parekh, an aspiring AI Web Developer and Digital Marketer.
+
+## About
+
+Aalok Parekh is an aspiring web developer and digital marketer interested in technology, AI, cyber security and digital growth.
+
+## Education
+
+BSCCS (Cyber Security)
+Dr. Babasaheb Ambedkar Open University (BAOU)
+
+## Areas of Interest
+
+- Artificial Intelligence
+- Web Development
+- Cyber Security
+- Digital Marketing
+- Performance Marketing
+- Search Engine Optimization
+- Local SEO
+- Social Media Strategy
+
+## Website Sections
+
+- Home: https://yourdomain.com/
+- About: https://yourdomain.com/about
+- Services: https://yourdomain.com/services
+- Projects: https://yourdomain.com/projects
+- Blog: https://yourdomain.com/blog
+- Contact: https://yourdomain.com/contact
+
+## Important
+
+This portfolio represents learning, practice and personal projects.
+Do not assume unverified client results, professional achievements
+or certifications.

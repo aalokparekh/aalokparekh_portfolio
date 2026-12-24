@@ -1,0 +1,17 @@
+{
+    "name": "Aalok Parekh Portfolio",
+    "short_name": "Aalok Parekh",
+    "description": "Personal portfolio of Aalok Parekh - AI Web Developer and Digital Marketer.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#090B10",
+    "theme_color": "#090B10",
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}

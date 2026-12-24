@@ -1,0 +1,30 @@
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  fill="none"
+>
+  <rect
+    width="64"
+    height="64"
+    rx="16"
+    fill="#090B10"
+  />
+
+  <path
+    d="M15 47L27 17H36L48 47H39L36.5 40H25.5L23 47H15Z"
+    fill="#70C7FF"
+  />
+
+  <path
+    d="M28 33H34L31 24L28 33Z"
+    fill="#090B10"
+  />
+
+  <path
+    d="M43 17H49V47H43"
+    stroke="#F1F5F9"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+</svg>

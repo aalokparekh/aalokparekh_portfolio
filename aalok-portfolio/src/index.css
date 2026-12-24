@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #090B10;
+  --color-bg-secondary: #151A23;
+  --color-card: #11151D;
+  --color-accent: #70C7FF;
+  --color-accent-hover: #A5DEFF;
+  --color-text: #F1F5F9;
+  --color-text-secondary: #A1AAB8;
+  --color-muted: #8D98A8;
+  --color-border: #303744;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-bg);
+}
+
+body {
+  min-width: 320px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #090B10;
+}
+
+.container-custom {
+  width: min(100% - 40px, 1200px);
+  margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+  .container-custom {
+    width: min(100% - 32px, 1200px);
+  }
+}
+
+
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+
+/* Skills Section */
+
+#skills {
+  scroll-margin-top: 90px;
+}
+
+.skill-card {
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+  .skill-card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+/* Accessibility: Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
